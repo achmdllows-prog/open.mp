@@ -55,7 +55,7 @@ static const std::map<String, ConfigStorage> Defaults {
 	{ "enable_query", true },
 	{ "language", String("") },
 	{ "max_bots", 0 },
-	{ "max_players", 50 },
+	{ "max_players", 2048 },
 	{ "name", String("open.mp server") },
 	{ "password", String("") },
 	{ "sleep", 5.0f },

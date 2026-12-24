@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.19)
-project(open-mp LANGUAGES C CXX VERSION 1.6.7)
+project(open-mp LANGUAGES C CXX VERSION 7.13.0)
 
 set_property(GLOBAL PROPERTY USE_FOLDERS ON)
 

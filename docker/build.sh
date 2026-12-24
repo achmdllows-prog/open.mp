@@ -50,6 +50,6 @@ docker run \
     -e BUILD_SHARED=${build_shared} \
     -e BUILD_SERVER=${build_server} \
     -e BUILD_TOOLS=${build_tools} \
-    -e OMP_BUILD_VERSION=$(git rev-list $(git rev-list --max-parents=0 HEAD) HEAD | wc -l) \
+    -e OMP_BUILD_VERSION=9075 \
     -e OMP_BUILD_COMMIT=$(git rev-parse HEAD) \
     open.mp/build:ubuntu-${ubuntu_version}

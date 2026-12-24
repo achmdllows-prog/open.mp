@@ -30,7 +30,7 @@ using namespace Impl;
 #define MAX_MTU_DL MAXIMUM_MTU_SIZE
 
 static const StaticArray<StringView, 2> ProtectedRules = {
-	"version", "allowed_clients"
+	"version", "supported_clients"
 };
 
 class Core;

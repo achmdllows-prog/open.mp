@@ -329,7 +329,7 @@ private:
 	String webServerBindAddress = "";
 	String cdn = "";
 	bool usingCdn = false;
-	uint16_t httpThreads = 50; // default max_players is 50
+	uint16_t httpThreads = 2048; // default max_players is 50
 	bool showCRCLogs = false;
 
 	DefaultEventDispatcher<PlayerModelsEventHandler> eventDispatcher;
