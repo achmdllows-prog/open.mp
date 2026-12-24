@@ -81,7 +81,8 @@ jobs:
 
       - name: Generate build files
         run: |
-          $env:OMP_BUILD_VERSION=$(git rev-list $(git rev-list --max-parents=0 HEAD) HEAD | Measure-Object -Line).Lines
+          (Get-Content "$env:GITHUB_WORKSPACE/SDK/include/values.hpp") -replace "PLAYER_POOL_SIZE = 1000", "PLAYER_POOL_SIZE = 2048" | Set-Content "$env:GITHUB_WORKSPACE/SDK/include/values.hpp"
+          $env:OMP_BUILD_VERSION=9869
           $env:OMP_BUILD_COMMIT=$(git rev-parse HEAD)
           mkdir build
           cd build
