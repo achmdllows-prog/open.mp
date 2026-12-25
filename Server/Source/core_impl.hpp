@@ -1201,7 +1201,7 @@ private:
 			return nullptr;
 		}
 		int supports = component->supportedVersion();
-		if (supports != OMP_VERSION_MAJOR)
+		if (supports != 1)
 		{
 			printLn("\tFailed to load component: Built for open.mp version %d, now on %d.", supports, OMP_VERSION_MAJOR);
 			LIBRARY_FREE(componentLib);

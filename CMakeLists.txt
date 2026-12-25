@@ -159,3 +159,4 @@ if(BUILD_ABI_CHECK_TOOL)
 endif()
 # trigger build
 # trigger 2
+# fix component version
